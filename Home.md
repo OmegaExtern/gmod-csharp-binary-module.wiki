@@ -14,5 +14,5 @@ Valid examples:
 3. Before you can use a binary module you must call [require function](http://wiki.garrysmod.com/page/Global/require) (in appropriate Lua realm and platform) and specify the name of binary module.  
 Valid example:  
 ```lua
-require("another_module") -- This will search for binary module called "gmX_another_module_Y", where X is current Lua realm and Y is operating system platform.
+require("another_module") -- This will search for binary module called "gmX_another_module_Y", where X is current Lua realm ("gmcl_" on CLIENT state and "gmsv_" on SERVER state) and Y is operating system platform.
 ```
